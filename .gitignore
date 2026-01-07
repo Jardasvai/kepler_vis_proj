@@ -1,0 +1,31 @@
+# Node / Vite
+node_modules/
+.vite/
+dist/
+frontend/dist/
+npm-debug.log*
+
+# Env & local config
+.env
+.env.local
+.env.*.local
+
+# Editor
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+csv2parquet_partial.py
+aggregate.py
+# Data (large generated or source extracts)
+dataset_parquet/
+*.parquet
+*.arrow
+*.feather
+*.csv
